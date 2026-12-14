@@ -36,7 +36,3 @@ addresses (e.g. "daftarsekarang"), so I added a separate link check.
 
 ## Privacy
 The raw data is not included, to protect account owners.
-
-## Next steps
-- Manually review a sample to measure accuracy.
-- Test the rules on new data.
